@@ -3,6 +3,7 @@
 # Полезные ссылки
 - [[Протоколы созвонов(Meeting Minutes)]] 
 - [Backlog задач](https://github.com/orgs/otus-aspnet-2024-10-team2/projects/1/views/1)
+- [[Ретроспектива и планирование]]
 
 # Проектирование
 > Стадия до написаня кода
