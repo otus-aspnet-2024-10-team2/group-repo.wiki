@@ -51,14 +51,14 @@
 
 # Основной рабочий процесс:
 
-1. Разработка новой функции:
+## 1. Разработка новой функции:
 
 * git checkout -b feature/myfeature develop
 * `Кодирование `
 * git checkout develop
 * git merge --no-ff feature/myfeature
 
-2. Создание релиза:
+## 2. Создание релиза:
 
 * git checkout -b release/1.0.0 develop
 * `подготовка релиза`
@@ -67,7 +67,7 @@
 * git checkout main
 * git merge --no-ff release/1.0.0
 
-3. Срочное исправление:
+## 3. Срочное исправление:
 
 * git checkout -b hotfix/1.0.1 main
 * `исправление`
@@ -76,7 +76,7 @@
 * git checkout develop
 * git merge --no-ff hotfix/1.0.1
 
-Рекомендации:
+# Рекомендации:
 
 * Избегать прямых коммитов в main и develop
 * Использовать protected branches для main и develop
