@@ -53,28 +53,28 @@
 
 1. Разработка новой функции:
 
-git checkout -b feature/myfeature develop
-`Кодирование `
-git checkout develop
-git merge --no-ff feature/myfeature
+* git checkout -b feature/myfeature develop
+* `Кодирование `
+* git checkout develop
+* git merge --no-ff feature/myfeature
 
 2. Создание релиза:
 
-git checkout -b release/1.0.0 develop
-`подготовка релиза`
-git checkout develop
-git merge --no-ff release/1.0.0
-git checkout main
-git merge --no-ff release/1.0.0
+* git checkout -b release/1.0.0 develop
+* `подготовка релиза`
+* git checkout develop
+* git merge --no-ff release/1.0.0
+* git checkout main
+* git merge --no-ff release/1.0.0
 
 3. Срочное исправление:
 
-git checkout -b hotfix/1.0.1 main
-`исправление`
-git checkout main
-git merge --no-ff hotfix/1.0.1
-git checkout develop
-git merge --no-ff hotfix/1.0.1
+* git checkout -b hotfix/1.0.1 main
+* `исправление`
+* git checkout main
+* git merge --no-ff hotfix/1.0.1
+* git checkout develop
+* git merge --no-ff hotfix/1.0.1
 
 Рекомендации:
 
