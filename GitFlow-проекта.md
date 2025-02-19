@@ -76,7 +76,7 @@
 * git checkout develop
 * git merge --no-ff hotfix/1.0.1
 
-# Рекомендации:
+# Желательно:
 
 * Избегать прямых коммитов в main и develop
 * Использовать protected branches для main и develop
